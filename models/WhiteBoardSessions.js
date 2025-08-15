@@ -10,6 +10,7 @@ const drawEventSchema = new mongoose.Schema({
 
 const chatMessageSchema = new mongoose.Schema({
   user: String,
+  email: String,
   text: String,
   timestamp: { type: Date, default: Date.now }
 });
