@@ -3,7 +3,8 @@ import jwt from "jsonwebtoken";
 import User from "../models/user.model.js";
 
 // REGISTER
-export const register = async (req, res) => {
+export const register = async(req, res) => {
+  
   try {
     const { username, email, password } = req.body;
 
